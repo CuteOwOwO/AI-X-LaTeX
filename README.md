@@ -73,7 +73,7 @@
 
 第四頁的六篇經典論文、原文式號與符號對照見 [論文公式核對](examples/pokemon/CLASSIC-PAPERS.md)。
 
-已用 Luna 小 agent 做過一次隔離 Linux 下載、編譯、修改與舊報告轉換測試：[看實測紀錄與前後對照](docs/validation/luna-20261205.md)。
+舊版曾請 Luna 小 agent 從下載開始測過一次：[實測與前後對照](docs/validation/luna-20261205.md)。這次的寶可夢版另外做了[編譯、例句編號與資料重算檢查](docs/validation/pokemon-20261208.md)。
 
 採用 [ICLR 2026 官方模板](https://iclr.cc/Conferences/2026/AuthorGuide)的版式。
 
