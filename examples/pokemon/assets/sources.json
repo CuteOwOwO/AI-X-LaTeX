@@ -1,0 +1,18 @@
+{
+  "cubone": {
+    "source": "https://tw.portal-pokemon.com/images/pokedex/6c44a0ccb922bbb4345214f3fa0b9436a03c11f2.png",
+    "sha256": "69d75d5900848cfb2eefb282e59fef74ca49fc745940bcf06594298f182668d7"
+  },
+  "quagsire": {
+    "source": "https://tw.portal-pokemon.com/images/pokedex/695f16aee44c5436f2bd003f8f1ab1100cdf5383.png",
+    "sha256": "da26dd03b9545ee5afecae200bc875ddf11544942a3bb70b915a97b94924b3ce"
+  },
+  "shieldon": {
+    "source": "https://tw.portal-pokemon.com/images/pokedex/1e91c3a0f939f8a07c8ef2bab61ad73aa1eea664.png",
+    "sha256": "99673cab9cbc7fdd1cfdc3c0f3d83406eef9f4583f4e894a90bed3a02b7c524c"
+  },
+  "giratina": {
+    "source": "https://tw.portal-pokemon.com/images/pokedex/1a16fdaf9e25191bd623a9ba290010a820687a73.png",
+    "sha256": "e3d62d4320f15d8aea24bbcd06ea6656ec797ba85479e414baef9e4b8082bdc5"
+  }
+}

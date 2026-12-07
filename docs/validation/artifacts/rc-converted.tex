@@ -1,0 +1,60 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[UTF8,fontset=none,scheme=plain]{ctex}
+\setmainfont{texgyretermes-regular.otf}[
+  BoldFont=texgyretermes-bold.otf,
+  ItalicFont=texgyretermes-italic.otf,
+  BoldItalicFont=texgyretermes-bolditalic.otf]
+\setsansfont{texgyreheros-regular.otf}[
+  BoldFont=texgyreheros-bold.otf,
+  ItalicFont=texgyreheros-italic.otf,
+  BoldItalicFont=texgyreheros-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}[Scale=0.9]
+\setCJKmainfont{Noto Serif CJK TC}[BoldFont=Noto Serif CJK TC Bold]
+\setCJKsansfont{Noto Sans CJK TC}[BoldFont=Noto Sans CJK TC Bold]
+\setCJKmonofont{Noto Sans CJK TC}
+\usepackage{amsmath,booktabs,geometry,float}
+\geometry{margin=24mm}
+\usepackage[hidelinks]{hyperref}
+\title{RC 電路步階響應實驗報告}
+\author{測試同學\\課程：電路實驗}
+\date{}
+\begin{document}
+\maketitle
+\begin{center}
+\small 本報告與數據為虛構測試材料，供文件排版測試使用。
+\end{center}
+
+\section{實驗目的}
+觀察 RC 電路在步階輸入後的電容電壓變化，並比較理論值。
+
+\section{理論與條件}
+電阻 $R=10\,\mathrm{k}\Omega$，電容 $C=10\,\mathrm{\mu F}$，輸入電壓 $V_0=5\,\mathrm{V}$。時間常數為
+\begin{equation}
+\tau=RC=0.10\,\mathrm{s}.
+\end{equation}
+初始電壓為零時，電容電壓為
+\begin{equation}
+V_C(t)=V_0\left[1-\exp\left(-\frac{t}{\tau}\right)\right].
+\end{equation}
+
+\section{示範結果與討論}
+下表保留原報告的四筆理論示範數據。在 $t=0.10\,\mathrm{s}$ 時，電壓約為輸入電壓的 $63.2\%$。\mbox{這些數字}是理論排版範例，不是實際量測結果。電壓隨時間增加而接近 $5\,\mathrm{V}$；不能把 $4.32\,\mathrm{V}$ 寫成穩態電壓。
+
+\begin{table}[H]
+\centering
+\caption{時間與電容電壓（原始示範數據）}
+\begin{tabular}{cc}
+\toprule
+時間 $t$（秒） & 電容電壓（伏特）\\
+\midrule
+0.00 & 0.00\\
+0.05 & 1.97\\
+0.10 & 3.16\\
+0.20 & 4.32\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{結論}
+本次測試應保留參數、公式、四筆數據與上述限制。
+\end{document}

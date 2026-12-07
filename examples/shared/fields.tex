@@ -1,0 +1,52 @@
+\providecommand{\ClosingScene}{經濟組得到三欄係數、標準誤與 $R^2$，委員會卻誤以為三顆星代表米其林。}
+\section{語言學：主詞找到了，餅乾還沒有}
+\LanguageScene
+語言組先分析例~\ref{ex:cookie-clause} 的句法，再核對圖~\ref{fig:syntax-tree}。
+句子有主詞與受詞，證物箱卻只有空位。
+
+\begin{figure}[H]
+\centering
+\begin{forest}
+for tree={font=\small,align=center,l sep=4mm,s sep=4mm,inner sep=2pt,
+          edge={line width=0.5pt},parent anchor=south,child anchor=north}
+[S
+  [NP [Det [The]] [N [researcher]]]
+  [VP [V [ate]] [NP [Det [the]] [N [cookie]]]]
+]
+\end{forest}
+\caption{簡化的英語句法樹。NP 為名詞片語，VP 為動詞片語；本圖採 S、NP、VP 的教學分析。}
+\label{fig:syntax-tree}
+\end{figure}
+
+\begin{exe}
+\ex\label{ex:cookie-clause}
+\gll The researcher ate the cookie.\\
+     \textsc{def} researcher eat.\textsc{pst} \textsc{def} cookie\\
+\glt 「研究員吃了那片餅乾。」
+\ex\label{ex:cookie-question}
+Who ate the cookie? \hfill 「誰吃了那片餅乾？」
+\end{exe}
+例~\ref{ex:cookie-clause} 的 \textsc{def} 表定冠詞，\textsc{pst} 表過去式；
+例~\ref{ex:cookie-question} 把主詞換成疑問詞。語言組終於能準確地問「誰吃了」，卻沒人先問「送到了嗎」。
+
+\section{實證經濟與統計：星號不能兌換點心}
+以 \RegressionN{} 筆合成資料估計三組 OLS；應變數 $y_i$ 為點心滿意度，
+$w_i$ 為等待分鐘、$p_i$ 為價格、$f_i$ 為現烤指標：
+\begin{equation}
+y_i=\beta_0+\beta_1w_i+\beta_2p_i+\beta_3f_i+\varepsilon_i.
+\label{eq:ols}
+\end{equation}
+\begin{table}[H]
+\centering
+\caption{點心滿意度的迴歸估計（合成資料）。}\label{tab:regression}
+\small
+\input{data/regression-table.tex}
+\par\smallskip
+\begin{minipage}{0.90\linewidth}
+\footnotesize
+括號為傳統 OLS 標準誤；雙尾 $t$ 檢定：
+$^{*}p<0.10$、$^{**}p<0.05$、$^{***}p<0.01$。
+三欄使用相同觀測；結果僅示範模型比較，不作因果推論。
+\end{minipage}
+\end{table}
+\ClosingScene

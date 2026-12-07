@@ -1,0 +1,16 @@
+/input/*
+!/input/.gitkeep
+/work/*
+!/work/.gitkeep
+.DS_Store
+Thumbs.db
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+/.venv/
+__pycache__/
+/examples/scientists/

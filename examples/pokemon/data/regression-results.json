@@ -1,0 +1,93 @@
+{
+  "data_source": "snack-study.csv",
+  "synthetic": true,
+  "standard_errors": "classical OLS; two-sided Student t tests",
+  "star_cutoffs": {
+    "*": 0.1,
+    "**": 0.05,
+    "***": 0.01
+  },
+  "models": [
+    {
+      "predictors": [
+        "wait_minutes"
+      ],
+      "n": 48,
+      "r_squared": 0.391094937056079,
+      "adjusted_r_squared": 0.3778578704703416,
+      "df_resid": 46,
+      "terms": {
+        "const": {
+          "coefficient": 7.1228313907374865,
+          "standard_error": 0.20455759888028435,
+          "p_value": 1.0541926068537284e-34
+        },
+        "wait_minutes": {
+          "coefficient": -0.0761517641993307,
+          "standard_error": 0.014009890757491449,
+          "p_value": 2.011722331947881e-06
+        }
+      }
+    },
+    {
+      "predictors": [
+        "wait_minutes",
+        "price"
+      ],
+      "n": 48,
+      "r_squared": 0.4403466375460613,
+      "adjusted_r_squared": 0.41547315477033064,
+      "df_resid": 45,
+      "terms": {
+        "const": {
+          "coefficient": 7.562805436906184,
+          "standard_error": 0.2969761429171355,
+          "p_value": 2.2925455220120197e-28
+        },
+        "wait_minutes": {
+          "coefficient": -0.07048205141417155,
+          "standard_error": 0.013875416114213505,
+          "p_value": 7.053219929686058e-06
+        },
+        "price": {
+          "coefficient": -0.13039846901280855,
+          "standard_error": 0.06552622962014792,
+          "p_value": 0.05268522623608606
+        }
+      }
+    },
+    {
+      "predictors": [
+        "wait_minutes",
+        "price",
+        "fresh"
+      ],
+      "n": 48,
+      "r_squared": 0.6275446021678284,
+      "adjusted_r_squared": 0.6021499159519985,
+      "df_resid": 44,
+      "terms": {
+        "const": {
+          "coefficient": 7.410677864082915,
+          "standard_error": 0.24713372814131163,
+          "p_value": 6.344955424678639e-31
+        },
+        "wait_minutes": {
+          "coefficient": -0.07042044738122587,
+          "standard_error": 0.011447319302396735,
+          "p_value": 2.0192039747235984e-07
+        },
+        "price": {
+          "coefficient": -0.19733736901707596,
+          "standard_error": 0.055902201323410325,
+          "p_value": 0.0009876044244372213
+        },
+        "fresh": {
+          "coefficient": 0.8270723283576997,
+          "standard_error": 0.17587484497436398,
+          "p_value": 2.5574994484347576e-05
+        }
+      }
+    }
+  ]
+}
