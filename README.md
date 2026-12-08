@@ -4,7 +4,7 @@
 
 [完整 PDF（5 頁）](examples/pokemon/main.pdf) · [原始碼](examples/pokemon/main.tex)
 
-# 用 AI，把報告排成這樣
+# 別再用word打報告啦 試試看LaTeX吧
 
 下載這個 repo，用 VS Code 之類的編輯器打開，接著把下面的話貼給你的 agent。
 
