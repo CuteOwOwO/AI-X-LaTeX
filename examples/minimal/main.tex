@@ -1,0 +1,37 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[UTF8,fontset=none]{ctex}
+\usepackage[margin=25mm]{geometry}
+\usepackage{amsmath,booktabs}
+\IfFontExistsTF{Noto Serif CJK TC}{
+  \setCJKmainfont{Noto Serif CJK TC}
+}{\PackageError{minimal-report}{Noto Serif CJK TC is missing}{Install the static Noto CJK TC fonts before compiling.}}
+\IfFontExistsTF{Noto Sans CJK TC}{
+  \setCJKsansfont{Noto Sans CJK TC}
+}{\PackageError{minimal-report}{Noto Sans CJK TC is missing}{Install the static Noto CJK TC fonts before compiling.}}
+\title{午餐採買紀錄}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+\section{採買摘要}
+今天買了三個飯糰，每個三十元。令數量為 $n$、單價為 $p$，總支出為：
+\begin{equation}
+  C=np=3\times30=90\text{ 元}.
+  \label{eq:cost}
+\end{equation}
+式~\eqref{eq:cost} 的結果與表~\ref{tab:lunch} 一致。
+
+\begin{table}[h]
+\centering
+\caption{午餐採買明細}
+\label{tab:lunch}
+\begin{tabular}{lrrr}
+\toprule
+品項 & 數量 & 單價（元） & 小計（元） \\
+\midrule
+飯糰 & 3 & 30 & 90 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\end{document}

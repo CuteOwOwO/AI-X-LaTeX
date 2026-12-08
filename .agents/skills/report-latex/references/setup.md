@@ -25,18 +25,22 @@
 
 無字型的回歸測試還發現：Fandol 即使以 `.otf` 檔名載入成功，本範例仍有多個繁體中文字缺字。因此範例在缺少 Noto Serif / Sans CJK TC 時會明確停止並指向本指引；請先安裝上述靜態字型，不能把缺字 PDF 當成完成。這是需要 agent 協助的環境設定，不需要使用者先懂字型套件。
 
-## 首次下載與交付
+## 先編譯最小範例
 
-範例第五頁會重跑 OLS。先確認執行建置的 Python 環境可載入 `statsmodels`；缺少時在使用者可寫的虛擬環境安裝 `scripts/requirements.txt`。例如 Linux／macOS：
+把 `examples/minimal/main.tex` 複製到 `work/01-smoke/`，在那個資料夾執行 `tectonic --keep-logs main.tex`。使用 XeLaTeX 則至少編譯兩次，直到公式與表格引用確定。最小範例不需要 Python 統計套件。
+
+要查看 PDF，可用 Poppler 的 `pdftoppm -r 120 -png main.pdf preview`。交付前實際查看新輸出，核對中文字、公式、表格與引用；不要把 repo 附帶的 PDF 算作成功。
+
+Tectonic 首次編譯會下載套件和字型。觀察 log 是否持續前進，將首次設定耗時與後續修改耗時分開記錄。
+
+## 只有完整展示才需要 Python 分析環境
+
+使用者要求重建完整寶可夢報告時，再在虛擬環境安裝 `scripts/requirements.txt`。例如 Linux／macOS：
 
 ```sh
 python3 -m venv .venv
 .venv/bin/python -m pip install -r scripts/requirements.txt
-.venv/bin/python scripts/build_demo.py --preview
+.venv/bin/python scripts/build_demo.py
 ```
 
-Windows 使用對應的 `.venv\Scripts\python.exe`。依使用者現有 Python 環境調整，不覆寫系統 Python。原 AI 娘版不需 Python 統計套件，使用 `--example ai-girls`。
-
-Tectonic 首次編譯可能下載格式檔、套件和字型，觀察 log 是否持續前進；已安裝後再次編譯可使用快取。將首次設定耗時和後續修改耗時分開記錄。
-
-先用 `python scripts/build_demo.py` 產生 PDF；需要 README 圖片才加 `--preview`，後者另需 Poppler。交付前核對真正新產生的 PDF、內容與缺字，別把下載包附帶的 PDF 計為此次編譯成果。
+Windows 使用對應的 `.venv\Scripts\python.exe`。依使用者現有環境調整，不覆寫系統 Python。完整展示與 README 預覽的操作見 [範例維護](demo.md)。
