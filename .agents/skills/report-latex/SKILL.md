@@ -7,6 +7,8 @@ description: Help learners set up LaTeX and compile a small Chinese example, rev
 
 README 給人看，這份指引給 agent 執行。repo 根目錄是本檔向上三層。原始資料在 `input/`，成果放在 `work/` 的獨立資料夾；已有結果時建立新版本，不覆寫原稿。
 
+使用者可以只提供公開 repo 連結，不需要先下載 ZIP 或開啟本機副本。尚無副本時，由你將 `https://github.com/CuteOwOwO/AI-X-LaTeX` clone 到可寫的新子資料夾，再讀取本指引和必要檔案；已有副本就沿用，不覆蓋使用者現有專案。後續的報告可由使用者直接交給你，依需要複製到 `input/` 並保留原檔。
+
 依使用者目前的步驟繼續。第一次沒指定範圍時，先完成第一步；已裝好環境或明確要求處理報告時，沿用已確認的環境，不重新跑整套教學。已明確要求一次完成多步，就依授權接續，避免重複確認。
 
 ## 1. 裝環境，做一份小範例

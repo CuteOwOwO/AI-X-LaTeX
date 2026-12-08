@@ -6,18 +6,19 @@
 
 # 別再用word打報告啦 試試看LaTeX吧
 
-下載這個 repo，用 VS Code 之類的編輯器打開，接著把下面的話貼給你的 agent。
+在 VS Code 之類有 agent 的編輯器裡，直接貼下面這段。取得檔案和設定環境都交給 agent。
 
 1. **裝好環境，先做個小範例**
 
    ```text
-   請讀 .agents/skills/report-latex/SKILL.md，幫我裝好環境，
+   請用這個 repo 帶我開始：https://github.com/CuteOwOwO/AI-X-LaTeX
+   先讀 .agents/skills/report-latex/SKILL.md，幫我裝好環境，
    先做一份簡單的中文 LaTeX 報告，編譯成 PDF 給我看。
    ```
 
 2. **拿自己的舊報告改改看**
 
-   把舊報告放進 `input/`，再說：
+   把舊報告交給 agent，再說：
 
    ```text
    用我放進去的報告，先挑一兩頁改成 LaTeX，保留原本內容。
